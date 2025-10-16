@@ -1,0 +1,7 @@
+streamlit
+openai
+pandas
+gspread
+google-auth
+plotly
+reportlab
